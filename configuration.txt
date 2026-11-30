@@ -1,0 +1,28 @@
+%%%%%%%Configuration file%%%%%%%%
+#######MATERIAL PARAMETERS#######
+%Elastic Modulus (E) of Aluminium alloys
+75e9 
+%Poission's Ratio (nu)
+0.3
+%Yield strength (MPa)
+100e6
+%Linear Isotropic Hardening Modulus(H) (MPa)
+300e6
+
+#######BOUNDARY CONDITIONS (of tensile test)#######
+%Mesh grid dimensions-Number of elements in x direction
+32
+%Mesh grid dimensions-Number of elements in y direction (vertical)
+40
+%Applied total displacement (should be with in elastic limit of material)
+0.03
+%Number of increments or steps required to achieve total displacement being applied
+40
+
+#######SCALE (ONLY FOR ELASTIC DEFORMATION, TO VISUALIZE THE DEFORMED MESH)####### 
+%The amount of deformation could not significant enough to visualize, so we need to scale up the final displacement
+10
+
+
+
+
